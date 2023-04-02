@@ -8,6 +8,15 @@ The same ESP32 also runs:
 - spoken feedback decoded from a microSD card
 - capacitive touch sensing that knows when the reader has finished a character
 
+The design was peer reviewed and published at IEEE ICONAT 2023.
+
+[![IEEE ICONAT 2023](https://img.shields.io/badge/IEEE-ICONAT%202023-00629B)](https://doi.org/10.1109/ICONAT57137.2023.10080314)
+[![DOI](https://img.shields.io/badge/DOI-10.1109%2FICONAT57137.2023.10080314-blue)](https://doi.org/10.1109/ICONAT57137.2023.10080314)
+
+> **Interactive Educational Device for the Visually Impaired**
+> Vivek Agarwal, Vajjhala Keertana, Ishan Krishna, Mahim S P, Pavitra Y J
+> *2023 International Conference for Advancement in Technology (ICONAT)*, Goa, India, 24–26 January 2023, pp. 1–5.
+> [IEEE Xplore](https://ieeexplore.ieee.org/document/10080314) · DOI [10.1109/ICONAT57137.2023.10080314](https://doi.org/10.1109/ICONAT57137.2023.10080314)
 
 | Top view: six racks converging on one cell | Inside: servos, racks and printed housings | The finished top panel |
 |---|---|---|
@@ -138,7 +147,7 @@ The finished device was tested against a published single-cell solenoid display:
 | ![](docs/images/prototype1-servos.jpg) | ![](docs/images/prototype2-wokwi.jpeg) | ![](docs/images/final-circuit.jpg) |
 
 ## Documents
-- [`docs/publication/paper-author-draft.pdf`](docs/publication/paper-author-draft.pdf): the paper draft, submitted to IEEE ICONAT 2023.
+- [`docs/publication/paper-author-draft.pdf`](docs/publication/paper-author-draft.pdf): the authors' draft of the paper. The published version is on [IEEE Xplore](https://ieeexplore.ieee.org/document/10080314).
 - [`docs/publication/poster.pdf`](docs/publication/poster.pdf): the project poster.
 
 ## Repository layout
@@ -158,6 +167,19 @@ cd firmware
 pio run -t upload && pio device monitor
 ```
 Copy the audio prompts to a FAT32 microSD card first (see [`firmware/sd-card/README.md`](firmware/sd-card/README.md)). Then join the `Braille` network (password `12345678`, the device's own access point) and open `http://192.168.4.1`.
+
+## Citation
+```bibtex
+@inproceedings{agarwal2023braille,
+  title     = {Interactive Educational Device for the Visually Impaired},
+  author    = {Agarwal, Vivek and Keertana, Vajjhala and Krishna, Ishan and S P, Mahim and Y J, Pavitra},
+  booktitle = {2023 International Conference for Advancement in Technology (ICONAT)},
+  address   = {Goa, India},
+  pages     = {1--5},
+  year      = {2023},
+  doi       = {10.1109/ICONAT57137.2023.10080314}
+}
+```
 
 ## References
 1. G. C. Bettelani *et al.*, "Design and Validation of the Readable Device: A Single-Cell Electromagnetic Refreshable Braille Display," *IEEE Trans. Haptics*, 13(1), 2020. doi:10.1109/TOH.2020.2970929

@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper below."
+title: "Refreshable Braille Display with Braille Keyboard"
+authors:
+  - family-names: Agarwal
+    given-names: Vivek
+  - family-names: Keertana
+    given-names: Vajjhala
+  - family-names: Krishna
+    given-names: Ishan
+  - family-names: "S P"
+    given-names: Mahim
+  - family-names: "Y J"
+    given-names: Pavitra
+preferred-citation:
+  type: conference-paper
+  title: "Interactive Educational Device for the Visually Impaired"
+  authors:
+    - family-names: Agarwal
+      given-names: Vivek
+    - family-names: Keertana
+      given-names: Vajjhala
+    - family-names: Krishna
+      given-names: Ishan
+    - family-names: "S P"
+      given-names: Mahim
+    - family-names: "Y J"
+      given-names: Pavitra
+  collection-title: "2023 International Conference for Advancement in Technology (ICONAT)"
+  conference:
+    name: "2023 International Conference for Advancement in Technology (ICONAT)"
+    city: Goa
+    country: IN
+  start: 1
+  end: 5
+  year: 2023
+  doi: "10.1109/ICONAT57137.2023.10080314"
